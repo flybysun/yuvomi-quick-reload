@@ -1,0 +1,48 @@
+{
+  "manifestVersion": 1,
+  "id": "neu-laden",
+  "name": "Neu laden",
+  "version": "1.1.0",
+  "description": "Neu laden per Tipp. Die Übersichtskachel aktiviert die Aktualisierung nach 60 Sekunden im Hintergrund und bei erneuter Verbindung.",
+  "entry": "index-1.1.js",
+  "style": "style-1.1.css",
+  "icon": "refresh-cw",
+  "accent": "#6C3AED",
+  "menu": {
+    "show": true,
+    "label": "Neu laden",
+    "icon": "refresh-cw",
+    "order": 101
+  },
+  "page": {
+    "composition": "reading",
+    "width": "reading",
+    "navigation": "standard",
+    "responsive": "standard"
+  },
+  "capabilities": {
+    "permissions": {
+      "module": {
+        "label": "Neu laden",
+        "icon": "refresh-cw"
+      },
+      "widgets": [
+        {
+          "id": "aktuell",
+          "label": "Aktualisierung",
+          "icon": "refresh-cw"
+        }
+      ]
+    },
+    "widgets": [
+      {
+        "id": "aktuell",
+        "label": "Aktualisierung",
+        "icon": "refresh-cw",
+        "entry": "index-1.1.js",
+        "defaultSize": "2x1",
+        "defaultVisible": true
+      }
+    ]
+  }
+}

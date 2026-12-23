@@ -1,0 +1,6 @@
+.yuvo-reload-status { color:inherit; font:inherit; padding-block:1rem; }
+.yr-card{display:flex;flex-direction:column;justify-content:center;gap:.35rem;min-width:0;height:100%;font:inherit;color:inherit}
+.yr-card small{opacity:.8;line-height:1.25}
+.yr-card>div{display:flex;gap:.3rem;flex-wrap:wrap}
+.yr-card button.btn{font-family:inherit;font-size:.81rem;padding:.3rem .6rem;min-height:2.1rem;border-radius:1.5rem;color:var(--primary,#7143dc);background:transparent;border:1px solid currentColor}
+.yr-card button[aria-pressed=true]{background:var(--primary,#693bd3);color:white;border-color:transparent}
