@@ -57,7 +57,7 @@ Das Modul **1.1.0** läuft eigenständig in Yuvomi. Home Assistant und Familienf
 
 ## English
 
-**Yuvomi Family Tasks** · [Project overview](https://github.com/flybysun/yuvomi-familienfreigaben/blob/main/PROJEKT.md#english) · [Daily Reset setup](https://github.com/flybysun/yuvomi-familienfreigaben/blob/main/TAGESWECHSEL.md#english)
+**Yuvomi Family Tasks** · [Project overview](https://github.com/flybysun/yuvomi-familienfreigaben/blob/main/PROJEKT.md#english) · [Daily Tasks Reload setup](https://github.com/flybysun/yuvomi-familienfreigaben/blob/main/TAGESWECHSEL.md#english)
 
 **Someone added milk to the shopping list at home, but it’s missing on your phone?** Tap **Neu laden** in the Yuvomi menu to reload the entire app. This is especially useful when you launch Yuvomi from your home screen without a browser toolbar.
 
