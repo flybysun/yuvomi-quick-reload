@@ -1,5 +1,7 @@
 # Neu laden für Yuvomi
 
+**Familienaufgaben mit Yuvomi** · [Projektübersicht](https://github.com/flybysun/yuvomi-familienfreigaben/blob/main/PROJEKT.md) · [Tageswechsel und Eltern-Push einrichten](https://github.com/flybysun/yuvomi-familienfreigaben/blob/main/TAGESWECHSEL.md)
+
 **Die Einkaufsliste wurde zu Hause ergänzt, aber auf deinem Handy fehlt noch die Milch?** Mit **Neu laden** aktualisierst du Yuvomi direkt im Menü. Das ist besonders praktisch, wenn du Yuvomi vom Home-Bildschirm öffnest und keine Adressleiste mit einem Aktualisieren-Knopf siehst.
 
 ## Zwei Wege zum aktuellen Stand
